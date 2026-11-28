@@ -221,3 +221,10 @@ Always add: #stickman #shorts #reiancreativeart (YouTube: put **#Shorts** in the
 - **YouTube title:** The Ring of Invisibility | Plato's Ring of Gyges | Story Shorts #Shorts
 - **YouTube description:** Glaucon's famous thought experiment from Plato's Republic, retold in 3D animation: would you still be good if no one could ever see you? Source: Plato, Republic II 359c–360d (Jowett tr.). Narration: AI voice (creator's own voice). Next episode: The Cave of Shadows.
 - **YouTube tags:** plato, ring of gyges, socrates, philosophy for kids, ethics, character, republic, shorts
+
+### BIB-009 – The Tower of Babel
+- **TikTok title:** He Asked for a Brick… and Got a GOAT 🐐🧱 Tower of Babel #bible #biblestories #storytime #animation
+- **TikTok description:** The whole world spoke one language, so they decided to build a tower up to heaven and make a name for themselves. Then God confused their language: "Mortar, please!" "Mor-tar-plees?" Pride builds towers to make its own name; humility lets God write the name. (Genesis 11:1-9) Next: Abram leaves home without a map. Follow @reian.creative.art · AI voice (creator's own voice) #towerofbabel #genesis #sundayschool #kidsbiblestories #faith #animatedstory #reiancreativeart
+- **YouTube title:** The Tower of Babel | Genesis 11 | Bible Story Shorts #Shorts
+- **YouTube description:** One language, one plain, one very tall tower, until God confused their speech and scattered them across the earth. Source: Genesis 11:1-9 (KJV). Narration: AI voice (creator's own voice). Next episode: Abram Leaves Home.
+- **YouTube tags:** tower of babel, genesis 11, bible stories, kids bible, sunday school, christian animation, humility, shorts

@@ -1,0 +1,18 @@
+{
+  "id": "BIB-009", "style": "v2", "series": "BIB", "series_badge": "STICKMAN BIBLE", "ep_number": 9,
+  "title": "The Tower of Babel",
+  "title_html": "The Tower<br>of Babel<br><span style=\"font-size:44px;color:#ffd23f;-webkit-text-stroke:9px #111\">GENESIS 11</span>",
+  "next_title": "Abram Leaves Home", "source": "Genesis 11:1-9 (KJV)", "lesson": "Pride builds towers to make its own name; humility lets God write the name.",
+  "voice": "bm_george", "speed": 1.05, "music": "lyre",
+  "lines": [
+    "After the Flood, the whole world spoke one language. One. No subtitles needed.",
+    "The people settled on a wide plain in the land of Shinar, and somebody had a big idea.",
+    "Come on! Let's make bricks, bake them hard, and build a city with a tower that reaches up to heaven. Let's make a name for ourselves.",
+    "So up it went, layer after layer, higher and higher.",
+    "Then the Lord came down to see the city and the tower. And He confused their language. A builder shouted for a brick, and was handed a goat.",
+    "Mortar, please! Mor-tar-plees? Nobody understood anybody. The building stopped.",
+    "The people scattered across the whole earth, and the city was called Babel. Pride builds towers to make its own name; humility lets God write the name.",
+    "Next time: Abram leaves home without a map. Follow so you don't miss it!"
+  ],
+  "gaps": [0.55, 0.5, 0.55, 0.55, 0.55, 0.6, 0.8, 0.0]
+}
