@@ -214,3 +214,10 @@ Always add: #stickman #shorts #reiancreativeart (YouTube: put **#Shorts** in the
 - **YouTube title:** Thunder and Anansi | West African Folk Tale | Story Shorts #Shorts
 - **YouTube description:** Anansi the spider, a magic pot from Thunder under the sea, and a stick with a mind of its own. Source: Barker & Sinclair, West African Folk-Tales (1917), tale IV. Narration: AI voice (creator's own voice). Next episode: Why the Lizard Keeps Nodding.
 - **YouTube tags:** anansi, anansi the spider, african folktales, west african stories, ghana, kids stories, sharing, greed, shorts
+
+### SOC-006 – The Ring of Invisibility
+- **TikTok title:** If You Were Invisible for a Day… What Would You Do? 💍 Plato's Ring of Gyges #philosophy #socrates #storytime #animation
+- **TikTok description:** A shepherd finds a golden ring that makes him invisible, and uses it to steal a kingdom. Glaucon says anyone would do the same. Socrates disagrees. Be honest: what would YOU do? Comment below. Character is what you do when no one can see you. Next: the cave of shadows. Follow @reian.creative.art · AI voice (creator's own voice) #plato #ringofgyges #ethics #character #kidsstories #animatedstory #reiancreativeart
+- **YouTube title:** The Ring of Invisibility | Plato's Ring of Gyges | Story Shorts #Shorts
+- **YouTube description:** Glaucon's famous thought experiment from Plato's Republic, retold in 3D animation: would you still be good if no one could ever see you? Source: Plato, Republic II 359c–360d (Jowett tr.). Narration: AI voice (creator's own voice). Next episode: The Cave of Shadows.
+- **YouTube tags:** plato, ring of gyges, socrates, philosophy for kids, ethics, character, republic, shorts
