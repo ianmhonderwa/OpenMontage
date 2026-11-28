@@ -91,7 +91,7 @@ Done: SOC-001 (pilot, branded 2026-11-14, Drive: https://drive.google.com/file/d
 | 27 | GRM-005 | The Wolf and the Seven Young Kids | Hunt tale 5, 'The Wolf and the Seven Young Kids' | Written – Batch 02 | – | [x] |
 | 28 | ANA-004 | Thunder and Anansi | Barker & Sinclair, tale IV, 'Thunder and Anansi' | Written – Batch 05 (2-part) | – | [x] |
 | 29 | SOC-006 | The Ring of Invisibility | Plato, Republic II 359c-360d | Written – Batch 01 | Lengthen: 124 words (min 130) | [x] |
-| 30 | BIB-009 | The Tower of Babel | Genesis 11:1-9 | Written – Batch 02 | – | [ ] |
+| 30 | BIB-009 | The Tower of Babel | Genesis 11:1-9 | Written – Batch 02 | – | [x] |
 | 31 | AES-005 | The Ass and the Grasshopper | Townsend, 'The Ass and the Grasshopper' | Written – Batch 02 | Trim: 164 words (max 160) | [ ] |
 | 32 | NAS-005 | Just Out for a Walk (the tomb) | Borrow, anecdote 5 in book order | Written – Batch 02 | – | [ ] |
 | 33 | BIB-010 | Abram Leaves Home | Genesis 12:1-9 | Written – Batch 02 | Trim: 169 words (max 160) | [ ] |
