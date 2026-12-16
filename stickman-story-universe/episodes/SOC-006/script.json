@@ -1,0 +1,26 @@
+{
+  "id": "SOC-006",
+  "style": "v2",
+  "series": "SOC",
+  "series_badge": "SOCRATES &amp; THE WISE ONES",
+  "ep_number": 6,
+  "title": "The Ring of Invisibility",
+  "title_html": "The Ring of<br>Invisibility",
+  "next_title": "The Cave of Shadows",
+  "source": "Plato, Republic II 359c-360d (Jowett tr.)",
+  "lesson": "Character is what you do when no one can see you.",
+  "voice": "bm_george",
+  "speed": 1.05,
+  "music": "lyre",
+  "lines": [
+    "Socrates' friend Glaucon told a story. A shepherd named Gyges found a crack in the earth after an earthquake.",
+    "Deep inside, he found a golden ring, and slipped it on.",
+    "When he turned the ring, he vanished! Nobody could see him at all.",
+    "What did he do? He stole, he lied, and he crept into the palace and took over the kingdom. Nobody could stop him.",
+    "Glaucon asked: wouldn't anyone do the same? People are only good because they're afraid of getting caught.",
+    "Be honest. If you were invisible for one day, what would you do? Tell us in the comments.",
+    "Socrates said a truly good person would act the same, with or without the ring. Your character is who you are when no one is watching.",
+    "Next time: prisoners in a cave who think shadows are real. Follow so you don't miss it!"
+  ],
+  "gaps": [0.55, 0.5, 0.55, 0.55, 0.55, 0.6, 0.8, 0.0]
+}
